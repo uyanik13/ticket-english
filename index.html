@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TicketEnglish">
+<meta name="theme-color" content="#0d1024">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>TicketEnglish</title>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div id="gloss"></div>
+<div id="toast"></div>
+
+<div id="app">
+  <header class="top">
+    <div class="stat" id="daysStat" title="Günlük seri">🔥 <b id="days">0</b></div>
+    <div class="stat" id="xpStat" title="Toplam XP">⚡ <b id="xp">0</b></div>
+    <div class="stat hearts" id="heartStat" title="Can">❤️ <b id="hp">5</b></div>
+    <button class="icon" id="settingsBtn" aria-label="Ayarlar">⚙️</button>
+  </header>
+
+  <div class="goal">
+    <span>Günlük hedef</span>
+    <div class="bar"><i id="goalFill"></i></div>
+    <span id="goalTxt"></span>
+  </div>
+
+  <nav class="levels" id="levels"></nav>
+  <div class="lvlprog"><div class="bar"><i id="lvlFill"></i></div><span id="lvlTxt"></span></div>
+
+  <section class="prompt">
+    <div class="mascot" id="mascot">🦊</div>
+    <div class="bubble">
+      <div class="tr" id="tr"></div>
+      <button class="icon small" id="sayTr" aria-label="Türkçesini dinle">🔈</button>
+    </div>
+  </section>
+
+  <div class="tools">
+    <button class="tool" id="listen">🔊 Dinle</button>
+    <button class="tool" id="slow">🐢 Yavaş</button>
+    <button class="tool" id="hint">💡 İpucu</button>
+    <div class="combo" id="combo"></div>
+  </div>
+
+  <div class="zone answer" id="answer"></div>
+  <div class="zone pool" id="pool"></div>
+  <p class="help">Dokun: ekle/çıkar · Sürükle: sırala · Basılı tut: Türkçesi</p>
+</div>
+
+<footer class="actions">
+  <button class="btn ghost" id="skip">Geç</button>
+  <button class="btn primary" id="check" disabled>Kontrol et</button>
+</footer>
+
+<div class="sheet" id="sheet">
+  <div class="sheet-head">
+    <span class="sheet-icon" id="sheetIcon"></span>
+    <div class="sheet-titles"><div id="sheetTitle"></div><div id="sheetSub"></div></div>
+    <button class="icon" id="sheetSay" aria-label="Cümleyi dinle">🔊</button>
+  </div>
+  <div id="sheetText"></div>
+  <div class="sheet-actions">
+    <button class="btn ghost" id="retry">Tekrar dene</button>
+    <button class="btn" id="continue">Devam</button>
+  </div>
+</div>
+
+<div class="modal" id="modal"><div class="modal-card" id="modalCard"></div></div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
