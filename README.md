@@ -4,6 +4,12 @@
 
 Canlı: https://uyanik13.github.io/ticket-english/
 
+Özellikler:
+- Alıştırmalar: 🧩 cümle kur, 🔤 çeviri seç, ✏️ boşluk doldur, 🎧 dinle-yaz, 🎤 konuş, 🎲 karışık
+- 🔁 Hatalarım: yanlış cümleler aralıklı tekrar (SRS) ile geri gelir; zorlandığın kelimeler daha sık çıkar
+- 📖 Kelimelerim + kelime kartları, 📘 gramer notları, 📊 istatistik, 🏅 rozetler
+- Açık / koyu / otomatik tema, sesli okuma (TTS), seri, günlük hedef, kombo, can
+
 - `index.html` / `style.css` / `app.js`: arayüz ve oyun
-- `data.js`: kelime listeleri, cümle şablonları, sözlük
+- `data.js`: kelime listeleri, cümle şablonları, sözlük; günlük iş sohbeti tarzında genel cümleler
 - `sw.js` + `manifest.json`: PWA (ana ekrana ekle, çevrimdışı)
