@@ -8,6 +8,7 @@ Canlı: https://uyanik13.github.io/ticket-english/
 - Alıştırmalar: 🧩 cümle kur, 🔤 çeviri seç, ✏️ boşluk doldur, 🎧 dinle-yaz, 🎤 konuş, 🎲 karışık
 - 🔁 Hatalarım: yanlış cümleler aralıklı tekrar (SRS) ile geri gelir; zorlandığın kelimeler daha sık çıkar
 - 📖 Kelimelerim + kelime kartları, 📘 gramer notları, 📊 istatistik, 🏅 rozetler
+- 🗣️ Daily standup konuşmaları: güncelleme verme, soru-cevap, engel bildirme
 - Açık / koyu / otomatik tema, sesli okuma (TTS), seri, günlük hedef, kombo, can
 
 - `index.html` / `style.css` / `app.js`: arayüz ve oyun
